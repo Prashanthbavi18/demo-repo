@@ -1,2 +1,2 @@
 # demo-repo
-owner prashanth
+owner prashanth (he is owner)
